@@ -1,1 +1,3 @@
-Welcome to the Judge wiki! Documentation is available for admins [here](https://github.com/MercerBinaryBears/Judge/wiki/Admin-Docs)
+Welcome to the Judge wiki!
+* [Admin Docs](https://github.com/MercerBinaryBears/Judge/wiki/Admin-Docs)
+* [Judge Docs](https://github.com/MercerBinaryBears/Judge/wiki/Judge-Docs)
